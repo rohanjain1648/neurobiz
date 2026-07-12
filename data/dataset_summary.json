@@ -1,0 +1,18 @@
+{
+  "total": 37,
+  "by_input_type": {
+    "prompt": 21,
+    "document": 9,
+    "conversation": 7
+  },
+  "by_cost_label": {
+    "Efficient": 10,
+    "Medium-Cost": 16,
+    "High-Cost": 11
+  },
+  "token_stats": {
+    "min": 7,
+    "max": 759,
+    "mean": 94.9
+  }
+}
